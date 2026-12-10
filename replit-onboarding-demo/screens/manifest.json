@@ -1,0 +1,429 @@
+{
+  "app": "Demo Bank - Visa Digital Enablement SDK demo",
+  "device": "phone",
+  "screens": [
+    {
+      "order": 1,
+      "file": "screens/01-home.html",
+      "route": "/home",
+      "step": "Mobile banking home",
+      "title": "Home",
+      "purpose": "Demo Bank home: balances, quick actions and recent activity.",
+      "bytes": 100878
+    },
+    {
+      "order": 2,
+      "file": "screens/02-cards.html",
+      "route": "/cards",
+      "step": "Cards and card services",
+      "title": "Cards",
+      "purpose": "The cardholder's checking and savings cards, each with an Activate button.",
+      "bytes": 247891
+    },
+    {
+      "order": 3,
+      "file": "screens/03-card-services.html",
+      "route": "/card-services",
+      "step": "Cards and card services",
+      "title": "Card services",
+      "purpose": "Card actions: card details, digital wallets, financial assistant, customize card art, share your card, subscriptions, payment passkey.",
+      "bytes": 109869
+    },
+    {
+      "order": 4,
+      "file": "screens/04-activate-card.html",
+      "route": "/activate-card",
+      "step": "Activate a card",
+      "title": "Activate",
+      "purpose": "Confirm card number, expiry and security code to activate the physical card.",
+      "bytes": 117617
+    },
+    {
+      "order": 5,
+      "file": "screens/05-card-activated.html",
+      "route": "/card-activated",
+      "step": "Activate a card",
+      "title": "Card activated",
+      "purpose": "Card is active. Shows the full card number, expiry and security code, with a link to customize the card.",
+      "bytes": 119797
+    },
+    {
+      "order": 6,
+      "file": "screens/06-card-gallery.html",
+      "route": "/card-gallery",
+      "step": "Digital card art",
+      "title": "Gallery",
+      "purpose": "Pick a card design from the gallery (nature, sports, travel, hobby).",
+      "bytes": 989489
+    },
+    {
+      "order": 7,
+      "file": "screens/07-card-saved.html",
+      "route": "/card-saved",
+      "step": "Digital card art",
+      "title": "Design saved",
+      "purpose": "Confirms the new card art was saved and will show in digital wallets.",
+      "bytes": 211836
+    },
+    {
+      "order": 8,
+      "file": "screens/08-wallet-intro.html",
+      "route": "/wallet-intro",
+      "step": "Push provisioning",
+      "title": "Add to wallet",
+      "purpose": "Digital wallet screen offering Add to Wallet for the Demo Bank card.",
+      "bytes": 182840
+    },
+    {
+      "order": 9,
+      "file": "screens/09-wallet-adding.html",
+      "route": "/wallet-adding",
+      "step": "Push provisioning",
+      "title": "Adding card",
+      "purpose": "The card is being pushed into the wallet (Adding card...).",
+      "bytes": 179904
+    },
+    {
+      "order": 10,
+      "file": "screens/10-wallet-added.html",
+      "route": "/wallet-added",
+      "step": "Push provisioning",
+      "title": "Card added",
+      "purpose": "Card added and ready for digital pay.",
+      "bytes": 180540
+    },
+    {
+      "order": 11,
+      "file": "screens/11-wallet-done.html",
+      "route": "/wallet-done",
+      "step": "Push provisioning",
+      "title": "Linked",
+      "purpose": "Card ending 4829 linked to the wallet and ready for payments.",
+      "bytes": 86633
+    },
+    {
+      "order": 12,
+      "file": "screens/12-share-intro.html",
+      "route": "/share-intro",
+      "step": "Card sharing",
+      "title": "Share card",
+      "purpose": "Explains sharing the card with a trusted user: spending controls and shared visibility.",
+      "bytes": 336608
+    },
+    {
+      "order": 13,
+      "file": "screens/13-share-recipient.html",
+      "route": "/share-recipient",
+      "step": "Card sharing",
+      "title": "Recipient",
+      "purpose": "Enter the recipient's name, country, relationship, date of birth, email and phone.",
+      "bytes": 92553
+    },
+    {
+      "order": 14,
+      "file": "screens/14-share-review.html",
+      "route": "/share-review",
+      "step": "Card sharing",
+      "title": "Review",
+      "purpose": "Review the card, recipient, spending limit and alerts before sharing.",
+      "bytes": 92102
+    },
+    {
+      "order": 15,
+      "file": "screens/15-share-sent.html",
+      "route": "/share-sent",
+      "step": "Card sharing",
+      "title": "Card shared",
+      "purpose": "Jane's app after sharing, with the recipient's phone showing the 'A card was shared with you' lock screen notification.",
+      "bytes": 105607
+    },
+    {
+      "order": 16,
+      "file": "screens/16-ai-dashboard.html",
+      "route": "/ai-dashboard",
+      "step": "Financial assistant",
+      "title": "Dashboard",
+      "purpose": "AI Financial Assistant dashboard: spend snapshot, biggest movers, top categories, subscriptions, alerts and tips.",
+      "bytes": 106655
+    },
+    {
+      "order": 17,
+      "file": "screens/17-ai-chat.html",
+      "route": "/ai-chat",
+      "step": "Financial assistant",
+      "title": "Chat",
+      "purpose": "Chat with the assistant, with suggested questions to start.",
+      "bytes": 89970
+    },
+    {
+      "order": 18,
+      "file": "screens/18-ai-chat-answer.html",
+      "route": "/ai-chat-answer",
+      "step": "Financial assistant",
+      "title": "Answer",
+      "purpose": "The assistant summarizes spending, top categories and subscriptions in plain language.",
+      "bytes": 90780
+    },
+    {
+      "order": 19,
+      "file": "screens/19-sub-intro.html",
+      "route": "/sub-intro",
+      "step": "Subscription management",
+      "title": "Get started",
+      "purpose": "Intro to detecting, switching and managing subscriptions on the card.",
+      "bytes": 90018
+    },
+    {
+      "order": 20,
+      "file": "screens/20-sub-detected.html",
+      "route": "/sub-detected",
+      "step": "Subscription management",
+      "title": "Detected",
+      "purpose": "Three recurring payments detected on the card, with options to switch more subscriptions to it.",
+      "bytes": 88493
+    },
+    {
+      "order": 21,
+      "file": "screens/21-sub-select.html",
+      "route": "/sub-select",
+      "step": "Subscription management",
+      "title": "Pick merchant",
+      "purpose": "Choose a merchant to switch to this card, filtered by category.",
+      "bytes": 100672
+    },
+    {
+      "order": 22,
+      "file": "screens/22-sub-select-chosen.html",
+      "route": "/sub-select-chosen",
+      "step": "Subscription management",
+      "title": "Confirm switch",
+      "purpose": "Confirmation sheet for switching a merchant's subscription to this card.",
+      "bytes": 104556
+    },
+    {
+      "order": 23,
+      "file": "screens/23-sub-signin.html",
+      "route": "/sub-signin",
+      "step": "Subscription management",
+      "title": "Merchant sign-in",
+      "purpose": "Sign in to the merchant so the card on file can be switched.",
+      "bytes": 89276
+    },
+    {
+      "order": 24,
+      "file": "screens/24-sub-success.html",
+      "route": "/sub-success",
+      "step": "Subscription management",
+      "title": "Card switched",
+      "purpose": "The merchant now bills this card.",
+      "bytes": 87051
+    },
+    {
+      "order": 25,
+      "file": "screens/25-sub-home.html",
+      "route": "/sub-home",
+      "step": "Subscription management",
+      "title": "My subscriptions",
+      "purpose": "All active subscriptions with next payment dates and the 30-day total.",
+      "bytes": 97962
+    },
+    {
+      "order": 26,
+      "file": "screens/26-sub-detail.html",
+      "route": "/sub-detail",
+      "step": "Subscription management",
+      "title": "Subscription detail",
+      "purpose": "One subscription: status, amount due, payment method and latest payment.",
+      "bytes": 90062
+    },
+    {
+      "order": 27,
+      "file": "screens/27-sub-transactions.html",
+      "route": "/sub-transactions",
+      "step": "Subscription management",
+      "title": "Payment history",
+      "purpose": "Recent recurring payments to the merchant.",
+      "bytes": 89813
+    },
+    {
+      "order": 28,
+      "file": "screens/28-sub-cancel-signin.html",
+      "route": "/sub-cancel-signin",
+      "step": "Subscription management",
+      "title": "Cancel: sign in",
+      "purpose": "Sign in to the merchant to cancel the subscription.",
+      "bytes": 89284
+    },
+    {
+      "order": 29,
+      "file": "screens/29-sub-cancelled.html",
+      "route": "/sub-cancelled",
+      "step": "Subscription management",
+      "title": "After cancelling",
+      "purpose": "The list updates: one fewer active subscription and a lower 30-day total.",
+      "bytes": 96897
+    },
+    {
+      "order": 30,
+      "file": "screens/30-passkey-home.html",
+      "route": "/passkey-home",
+      "step": "Payment passkey",
+      "title": "Passkeys",
+      "purpose": "Passkeys for the card; none found on this device yet.",
+      "bytes": 88218
+    },
+    {
+      "order": 31,
+      "file": "screens/31-passkey-create.html",
+      "route": "/passkey-create",
+      "step": "Payment passkey",
+      "title": "Intro",
+      "purpose": "Checkout quickly and securely with a payment passkey: quick, safe and easy.",
+      "bytes": 149095
+    },
+    {
+      "order": 32,
+      "file": "screens/32-passkey-consent.html",
+      "route": "/passkey-consent",
+      "step": "Payment passkey",
+      "title": "Consent",
+      "purpose": "Confirm creating a payment passkey for this card on this device.",
+      "bytes": 157563
+    },
+    {
+      "order": 33,
+      "file": "screens/33-passkey-done.html",
+      "route": "/passkey-done",
+      "step": "Payment passkey",
+      "title": "Created",
+      "purpose": "Payment passkey created.",
+      "bytes": 116360
+    },
+    {
+      "order": 34,
+      "file": "screens/34-passkey-home-created.html",
+      "route": "/passkey-home-created",
+      "step": "Payment passkey",
+      "title": "Passkey active",
+      "purpose": "The passkey now shows on this device.",
+      "bytes": 89521
+    },
+    {
+      "order": 35,
+      "file": "screens/35-passkey-faq.html",
+      "route": "/passkey-faq",
+      "step": "Payment passkey",
+      "title": "FAQ",
+      "purpose": "How payment passkeys work, where to use them and what if a device is lost.",
+      "bytes": 89977
+    },
+    {
+      "order": 36,
+      "file": "screens/36-passkey-checkout.html",
+      "route": "/passkey-checkout",
+      "step": "Passkey checkout",
+      "title": "Checkout",
+      "purpose": "Merchant checkout with the Visa card selected.",
+      "bytes": 150087
+    },
+    {
+      "order": 37,
+      "file": "screens/37-passkey-identified.html",
+      "route": "/passkey-identified",
+      "step": "Passkey checkout",
+      "title": "Identified",
+      "purpose": "Visa recognizes the cardholder and offers to verify.",
+      "bytes": 212167
+    },
+    {
+      "order": 38,
+      "file": "screens/38-passkey-verify.html",
+      "route": "/passkey-verify",
+      "step": "Passkey checkout",
+      "title": "Verify",
+      "purpose": "The cardholder is asked to verify with fingerprint, face or screen lock.",
+      "bytes": 151862
+    },
+    {
+      "order": 39,
+      "file": "screens/39-passkey-approved.html",
+      "route": "/passkey-approved",
+      "step": "Passkey checkout",
+      "title": "Order confirmed",
+      "purpose": "Order confirmed after passkey verification.",
+      "bytes": 118718
+    },
+    {
+      "order": 40,
+      "file": "screens/40-purchase-tap.html",
+      "route": "/purchase-tap",
+      "step": "Declined purchase",
+      "title": "Tap to pay",
+      "purpose": "Contactless purchase of $1,503.99 at Fashion Label is processing.",
+      "bytes": 105042
+    },
+    {
+      "order": 41,
+      "file": "screens/41-purchase-processing.html",
+      "route": "/purchase-processing",
+      "step": "Declined purchase",
+      "title": "Processing",
+      "purpose": "The purchase is processing at the terminal.",
+      "bytes": 105137
+    },
+    {
+      "order": 42,
+      "file": "screens/42-purchase-declined.html",
+      "route": "/purchase-declined",
+      "step": "Declined purchase",
+      "title": "Declined at terminal",
+      "purpose": "The terminal shows Payment Declined: insufficient funds.",
+      "bytes": 105097
+    },
+    {
+      "order": 43,
+      "file": "screens/43-declined.html",
+      "route": "/declined",
+      "step": "Declined purchase",
+      "title": "Notification",
+      "purpose": "Jane's app shows a Transaction Declined notification.",
+      "bytes": 107099
+    },
+    {
+      "order": 44,
+      "file": "screens/44-decline-detail.html",
+      "route": "/decline-detail",
+      "step": "Declined purchase",
+      "title": "Declined detail",
+      "purpose": "Merchant, amount, status, reason (insufficient funds), card and location, with Add funds.",
+      "bytes": 88313
+    },
+    {
+      "order": 45,
+      "file": "screens/45-decline-addfunds.html",
+      "route": "/decline-addfunds",
+      "step": "Declined purchase",
+      "title": "Add funds",
+      "purpose": "Transfer money from savings to the card; $1,500 selected.",
+      "bytes": 90064
+    },
+    {
+      "order": 46,
+      "file": "screens/46-decline-processing.html",
+      "route": "/decline-processing",
+      "step": "Declined purchase",
+      "title": "Processing",
+      "purpose": "Processing the transfer and retrying the payment.",
+      "bytes": 88261
+    },
+    {
+      "order": 47,
+      "file": "screens/47-decline-approved.html",
+      "route": "/decline-approved",
+      "step": "Declined purchase",
+      "title": "Payment approved",
+      "purpose": "The retried $1,503.99 payment at Fashion Label is approved.",
+      "bytes": 88209
+    }
+  ]
+}

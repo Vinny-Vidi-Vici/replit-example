@@ -47,6 +47,68 @@ The app has a client-side router that shows a "404 Page Not Found" card on any p
 
 The `/api/...` requests you may see 404 in the console are the Replit backend's settings endpoints. The app falls back to its defaults, so the demo works without them.
 
+## Static screens (for importers that read HTML, not JavaScript)
+
+`index.html` is a React single-page app: its body is an empty `<div id="root">` and every screen is drawn by JavaScript, so a tool that only reads the HTML sees nothing. To fix that, `replit-onboarding-demo/screens/` holds the **real screens captured from the running app** as plain, self-contained HTML files (styles inline, images embedded, no JavaScript needed). Each one is a complete document and opens on its own.
+
+`replit-onboarding-demo/screens/manifest.json` lists them in demo order with a route, step name, title and purpose, for importers that want a structured list. Screens that share a `step` are tabs of one step.
+
+47 screens across these flows: home and cards, activate a card, digital card art, push provisioning (wallet), card sharing, AI financial assistant, subscription management, payment passkey (create and checkout), and declined purchase and retry.
+
+| # | File | Step | Screen |
+|---|---|---|---|
+| 1 | `01-home.html` | Mobile banking home | Home |
+| 2 | `02-cards.html` | Cards and card services | Cards |
+| 3 | `03-card-services.html` | Cards and card services | Card services |
+| 4 | `04-activate-card.html` | Activate a card | Activate |
+| 5 | `05-card-activated.html` | Activate a card | Card activated |
+| 6 | `06-card-gallery.html` | Digital card art | Gallery |
+| 7 | `07-card-saved.html` | Digital card art | Design saved |
+| 8 | `08-wallet-intro.html` | Push provisioning | Add to wallet |
+| 9 | `09-wallet-adding.html` | Push provisioning | Adding card |
+| 10 | `10-wallet-added.html` | Push provisioning | Card added |
+| 11 | `11-wallet-done.html` | Push provisioning | Linked |
+| 12 | `12-share-intro.html` | Card sharing | Share card |
+| 13 | `13-share-recipient.html` | Card sharing | Recipient |
+| 14 | `14-share-review.html` | Card sharing | Review |
+| 15 | `15-share-sent.html` | Card sharing | Card shared |
+| 16 | `16-ai-dashboard.html` | Financial assistant | Dashboard |
+| 17 | `17-ai-chat.html` | Financial assistant | Chat |
+| 18 | `18-ai-chat-answer.html` | Financial assistant | Answer |
+| 19 | `19-sub-intro.html` | Subscription management | Get started |
+| 20 | `20-sub-detected.html` | Subscription management | Detected |
+| 21 | `21-sub-select.html` | Subscription management | Pick merchant |
+| 22 | `22-sub-select-chosen.html` | Subscription management | Confirm switch |
+| 23 | `23-sub-signin.html` | Subscription management | Merchant sign-in |
+| 24 | `24-sub-success.html` | Subscription management | Card switched |
+| 25 | `25-sub-home.html` | Subscription management | My subscriptions |
+| 26 | `26-sub-detail.html` | Subscription management | Subscription detail |
+| 27 | `27-sub-transactions.html` | Subscription management | Payment history |
+| 28 | `28-sub-cancel-signin.html` | Subscription management | Cancel: sign in |
+| 29 | `29-sub-cancelled.html` | Subscription management | After cancelling |
+| 30 | `30-passkey-home.html` | Payment passkey | Passkeys |
+| 31 | `31-passkey-create.html` | Payment passkey | Intro |
+| 32 | `32-passkey-consent.html` | Payment passkey | Consent |
+| 33 | `33-passkey-done.html` | Payment passkey | Created |
+| 34 | `34-passkey-home-created.html` | Payment passkey | Passkey active |
+| 35 | `35-passkey-faq.html` | Payment passkey | FAQ |
+| 36 | `36-passkey-checkout.html` | Passkey checkout | Checkout |
+| 37 | `37-passkey-identified.html` | Passkey checkout | Identified |
+| 38 | `38-passkey-verify.html` | Passkey checkout | Verify |
+| 39 | `39-passkey-approved.html` | Passkey checkout | Order confirmed |
+| 40 | `40-purchase-tap.html` | Declined purchase | Tap to pay |
+| 41 | `41-purchase-processing.html` | Declined purchase | Processing |
+| 42 | `42-purchase-declined.html` | Declined purchase | Declined at terminal |
+| 43 | `43-declined.html` | Declined purchase | Notification |
+| 44 | `44-decline-detail.html` | Declined purchase | Declined detail |
+| 45 | `45-decline-addfunds.html` | Declined purchase | Add funds |
+| 46 | `46-decline-processing.html` | Declined purchase | Processing |
+| 47 | `47-decline-approved.html` | Declined purchase | Payment approved |
+
+Notes:
+- Captured in static mode with the demo's default data (Jane, checking •••• 4829, $12,458.32). Card-art images in these files are downscaled copies, not the original PNGs in `assets/`.
+- The screens are in demo order. Some are one moment of an animated state (for example the wallet "Adding card" screen and the terminal states of the declined purchase).
+
 ## What a correct render looks like
 
 A phone frame centered on the page showing "Demo Bank / Welcome back, Jane", checking and savings balances, an Activity list and a bottom nav (Home, Cards, Payments, More). Top right: "Reset Demo", "Make a purchase", "Admin" buttons. A legal disclaimer bar along the bottom. If you see "404 Page Not Found" instead, static mode isn't on (see above).
