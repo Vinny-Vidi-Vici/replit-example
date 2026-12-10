@@ -2,7 +2,7 @@
 
 Interactive demo of a branded mobile banking app ("Demo Bank") showing the Visa Digital Enablement SDK: push provisioning, digital card art, card sharing and more.
 
-The original was a single 35 MB HTML file exported from Replit (a Vite + React single-file build). It was split into the files below only so it fits under GitHub's 25 MB per-file upload limit. **No app logic was changed** apart from the one patch noted under "Static mode".
+The original was a single 35 MB HTML file exported from Replit (a Vite + React single-file build). It was split into the files below only so it fits under GitHub's 25 MB per-file upload limit. **No app logic was changed** apart from forcing static mode on (see "Static mode").
 
 ## Files
 
@@ -39,19 +39,13 @@ assert "assets/image-" not in html
 open("combined.html", "w").write(html)
 ```
 
-## Static mode (important when importing)
+## Static mode (already forced on)
 
-The app has a client-side router. On a normal web path it routes `/` to the demo, `/admin` to an admin screen, and **anything else to a "404 Page Not Found" card**. It also has a "static mode" that skips the router and renders the demo straight away. Static mode turns on when either of two checks (the same condition appears twice in the bundle) is true:
+The app has a client-side router that shows a "404 Page Not Found" card on any path other than `/`. Static mode skips the router and renders the demo straight away.
 
-```js
-window.location.protocol==="file:"
-||window.location.pathname.endsWith("/demo.html")
-||window.location.hostname.endsWith("github.io")   // added in this split so GitHub Pages works
-```
+**This repo's `index.html` has static mode hard-coded on.** The two original conditions (`protocol==="file:"||pathname.endsWith("/demo.html")||...`) were each replaced with `!0`, so the demo renders from any URL, sub-path, iframe or preview host. It was tested served from a deep sub-path on localhost. No other app logic was changed.
 
-**If the importer renders the page anywhere other than `/` on its own domain** (an iframe, `srcdoc`, a sub-path, a preview URL), the router will most likely show the 404 card instead of the demo. To prevent that, make static mode always on: in both places, replace the whole condition above with `true`. Search for `endsWith("/demo.html")` to find them; there are exactly two.
-
-Static mode is also the right mode for a demo, since it doesn't depend on Replit's backend (admin login, live connection checks).
+The `/api/...` requests you may see 404 in the console are the Replit backend's settings endpoints. The app falls back to its defaults, so the demo works without them.
 
 ## What a correct render looks like
 
